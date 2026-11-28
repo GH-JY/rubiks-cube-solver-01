@@ -1,0 +1,6 @@
+{
+  "name": "rubik-rotations-two-phase",
+  "private": true,
+  "type": "module",
+  "description": "Rotation-diversified Kociemba two-phase entry for rubiks-cube-solver-01-run-20261129"
+}
